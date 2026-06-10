@@ -1,47 +1,99 @@
-Simple Todo App (C#)
-Sebuah aplikasi manajemen tugas sederhana berbasis Command Line Interface (CLI) yang dibangun menggunakan bahasa pemrograman C#. Aplikasi ini dirancang untuk melatih logika dasar pemrograman, seperti penggunaan looping, list, dan conditional logic.
+# 📝 Simple Todo App (C# Top-Level Statements)
 
-Fitur Utama
-Tambah Todo: Menambahkan tugas baru ke dalam daftar.
+[![.NET Version](https://shields.io)](https://microsoft.com)
+[![Language](https://shields.io)](https://microsoft.com)
+[![License](https://shields.io)](LICENSE)
 
-Lihat Semua: Menampilkan seluruh daftar tugas yang telah dibuat dengan penomoran otomatis.
+A clean, minimalist, and interactive **Command Line Interface (CLI)** application built using **C#**. This project showcases how to build production-ready logic with zero boilerplate code, leveraging **C# Top-Level Statements** to keep the codebase elegant and highly readable.
 
-Hapus Todo: Menghapus tugas berdasarkan nomor urut yang dipilih.
+---
 
-Keluar: Menutup aplikasi dengan aman.
+## ✨ Features
 
-Prasyarat
-Pastikan kamu telah menginstal .NET SDK di sistem kamu. Kamu bisa mengeceknya dengan menjalankan perintah ini di terminal:
+* 🆕 **Add Todo**: Append tasks dynamically to your active list.
+* 📋 **View All**: Display your current checklist with automated zero-indexed or 1-based numbering.
+* ❌ **Delete Todo**: Remove completed or unwanted tasks by their list index number.
+* 🚪 **Safe Exit**: Gracefully terminate the application runtime loop.
 
-Bash
+---
+
+## ⚡ Technical Highlights
+
+This application is engineered to demonstrate essential C# programming paradigms without the noise of traditional setups:
+
+* **Top-Level Statements**: No explicit `namespace`, `class Program`, or `static void Main(string[] args)`. Pure executable logic straight from the root.
+* **Dynamic Memory**: Utilizes `System.Collections.Generic.List<T>` to handle real-time data states efficiently.
+* **Resilient Engine**: Built inside a standard continuous execution loop (`while`), ensuring uninterrupted user workflows.
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+Ensure you have the **.NET SDK** installed on your machine. Check your environment version by running:
+
+```bash
 dotnet --version
-Cara Menjalankan
-Pastikan kamu berada di direktori proyek.
+```
 
-Jalankan aplikasi dengan perintah berikut:
+### Installation & Execution
 
-Bash
-dotnet run
-Penggunaan
-Setelah aplikasi berjalan, kamu akan disuguhkan menu interaktif seperti berikut:
+1. Clone this repository directly to your workspace:
+   ```bash
+   git clone https://github.com/iffatzarqalal603-design/C--ConsoleApp-TopLvlStatements.git
+   ```
+2. Navigate into the root project directory:
+   ```bash
+   cd C--ConsoleApp-TopLvlStatements
+   ```
+3. Boot up the console app:
+   ```bash
+   dotnet run
+   ```
 
-Plaintext
-=== Simple Todo App ===
+---
 
-1. Tambah todo
-2. Lihat semua
-3. Hapus todo
-4. Keluar
-Pilihan:
-Masukkan angka 1-4 sesuai dengan aksi yang ingin kamu lakukan.
+## 🎮 Interface Preview
 
-Jika memilih 1, ketikkan tugasmu dan tekan Enter.
+Once launched, you will interact with the application through this minimalist terminal command menu:
 
-Jika memilih 3, masukkan nomor urut tugas yang ingin dihapus.
+```plaintext
+=================================
+       🚀 SIMPLE TODO APP       
+=================================
+ 1. ➕ Add a new task
+ 2. 📋 View all active tasks
+ 3. ❌ Delete a finished task
+ 4. 🚪 Exit program
+=================================
+👉 Select an option (1-4): 
+```
 
-Catatan Teknis
-Data Structure: Menggunakan List<string> untuk menyimpan daftar tugas secara dinamis selama aplikasi berjalan.
+---
 
-Logic: Aplikasi berjalan dalam while loop yang akan terus berulang hingga pengguna memilih opsi "Keluar".
+## 🛠️ Built With
 
-Dibuat untuk tujuan pembelajaran pemrograman dasar C#.
+* **C#** - The primary logic language.
+* **.NET Runtime** - High-performance application engine.
+
+---
+
+## 🤝 Contributing
+
+Contributions make the open-source community an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
+
+1. Fork the Project
+2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the Branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+---
+
+## 👤 Author
+
+* **iffatzarqalal603-design** - [GitHub Profile](https://github.com/iffatzarqalal603-design)
+
+---
+Developed for foundational software engineering practice and modern C# design patterns.
